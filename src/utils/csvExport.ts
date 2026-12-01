@@ -6,7 +6,7 @@ export function createCsv(krav: Array<KravDto>) {
 		"Gjelder-ID",
 		"Vedtaksdato",
 		"Saksnummer",
-		"Kravidentifikator",
+		"Kravidentifikator Skatteetaten",
 		"Fagsystem-ID",
 		"Referanse gammelt vedtak",
 		"Beløp",

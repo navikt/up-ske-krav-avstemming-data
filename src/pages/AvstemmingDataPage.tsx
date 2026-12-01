@@ -51,7 +51,7 @@ export default function AvstemmingDataPage() {
                         <Table.HeaderCell scope="col">Gjelder-ID</Table.HeaderCell>
                         <Table.HeaderCell scope="col">Vedtaksdato</Table.HeaderCell>
                         <Table.HeaderCell scope="col">Saksnummer</Table.HeaderCell>
-                        <Table.HeaderCell scope="col">Kravidentifikator</Table.HeaderCell>
+                        <Table.HeaderCell scope="col">Kravidentifikator Skatteetaten</Table.HeaderCell>
                         <Table.HeaderCell scope="col">Fagsystem-ID</Table.HeaderCell>
                         <Table.HeaderCell scope="col">Referanse gammelt vedtak</Table.HeaderCell>
                         <Table.HeaderCell scope="col">Beløp</Table.HeaderCell>
