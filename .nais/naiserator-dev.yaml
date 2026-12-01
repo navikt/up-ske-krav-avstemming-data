@@ -2,9 +2,9 @@ apiVersion: "nais.io/v1alpha1"
 kind: "Application"
 metadata:
   name: up-ske-krav-avstemming-data
-  namespace: okonomi
+  namespace: utbetaling-tilbakekreving
   labels:
-    team: okonomi
+    team: utbetaling-tilbakekreving
 spec:
   image: "{{ image }}"
   port: 8080
